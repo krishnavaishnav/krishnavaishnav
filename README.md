@@ -15,4 +15,4 @@ I know both sides of an audit. I have implemented ISO 27001 across a company, an
 
 The projects below use fictional companies, people and data. Nothing comes from an employer or client.
 
-[Website and resume](https://krishnavaishnav.github.io) · [LinkedIn](https://www.linkedin.com/in/krishnathevaishnav) · [Email](mailto:krishnavaishnav.pit@gmail.com)
+[Website](https://krishnavaishnav.github.io) · [LinkedIn](https://www.linkedin.com/in/krishnathevaishnav) · [Email](mailto:krishnavaishnav.pit@gmail.com)
