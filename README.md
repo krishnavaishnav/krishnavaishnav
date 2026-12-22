@@ -2,7 +2,7 @@
 
 **Senior Internal IT Auditor and GRC implementer.** ISO 27001 Lead Auditor and Lead Implementer. Tallinn, Estonia.
 
-I know both sides of an audit. I have implemented ISO 27001 across a company, and I now lead internal audits for security, privacy and AI governance.
+I know both sides of security, privacy and AI audits. I have implemented ISO 27001 across a company, and I now lead internal audits.
 
 **Start here: [an internal audit report](https://github.com/krishnavaishnav/isms-build-and-audit/blob/main/3-report/audit-report.md).** Then follow [one risk from start to finish](https://github.com/krishnavaishnav/isms-build-and-audit#follow-one-risk-from-start-to-finish), including a fix that failed its retest.
 
